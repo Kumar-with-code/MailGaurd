@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Validator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="img/email.svg" alt="email">
+                <span>Logo</span></div>
+            <ul>
+                <li><a href="/">Login</a></li>
+                <li><a href="/">Sign Up</a></li>
+                <li><a href="/">About</a></li>
+                <li><a href="/">Contact Us</a></li>
+            </ul>
+            <button id="darkModeToggle" aria-label="Switch to Dark Mode">
+                <!-- Moon Icon (SVG) -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" 
+                    fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M21 12.79A9 9 0 0111.21 3a7 7 0 000 14A9 9 0 0021 12.79z"/>
+                </svg>
+            </button>
+        </nav>
+    </header>
+    <main>
+        <div class="container">
+            <h1>Enter your email to Validate</h1>
+            <form action="/submit" method="post">
+                <!-- Text input for username -->
+                <input type="email" id="email" name="email" placeholder="Enter Your Email To Validate" required size="45">
+                <br><br>
+                <!-- Submit button -->
+                <input id="submitBtn" class="btn" type="submit" value="Submit">
+            </form>
+        </div>
+
+        <div class="container">
+            <h2>Your Results</h2>
+            <div id="resultCont">
+                <h4>Your Results Will Appear Here</h4>
+            </div>
+        </div>
+
+    </main>
+    <footer>
+        <h4>Copyright &copy; 2024 MailGaurd</h4>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
